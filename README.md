@@ -12,6 +12,11 @@
   <img src="https://img.shields.io/badge/License-Proprietary-red" alt="License">
 </p>
 
+<p align="center">
+  <b>桌面版请访问：</b>
+  <a href="https://github.com/Huoxing999/answer-assistant-ocr">answer-assistant-ocr</a>
+</p>
+
 通过屏幕截图识别题目内容，自动匹配题库并显示参考答案。
 
 ## 功能特性
