@@ -1,0 +1,42 @@
+name: answer_assistant
+description: "OCR答题参考助手 - Android版"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.6 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  cupertino_icons: ^1.0.2
+
+  # OCR
+  google_mlkit_text_recognition: ^0.11.0
+
+  # Question bank file reading
+  csv: ^5.1.0
+
+  # File picking
+  file_picker: ^6.1.0
+
+  # Persistence
+  shared_preferences: ^2.2.0
+  path_provider: ^2.1.0
+
+  # Permission handling
+  permission_handler: ^11.0.0
+  spreadsheet_decoder: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
