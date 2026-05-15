@@ -1,6 +1,18 @@
-# 小星答题助手
+<p align="center">
+  <img src="assets/icon.png" width="150" alt="小星答题助手图标">
+</p>
 
-基于 OCR 屏幕识别的答题参考助手 Android 应用。通过屏幕截图识别题目内容，自动匹配题库并显示参考答案。
+<h1 align="center">小星答题助手</h1>
+
+<p align="center">基于 OCR 屏幕识别的答题参考助手 Android 应用</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-7.0%2B-green?logo=android" alt="Android 7.0+">
+  <img src="https://img.shields.io/badge/Flutter-3.2+-blue?logo=flutter" alt="Flutter 3.2+">
+  <img src="https://img.shields.io/badge/License-Proprietary-red" alt="License">
+</p>
+
+通过屏幕截图识别题目内容，自动匹配题库并显示参考答案。
 
 ## 功能特性
 
