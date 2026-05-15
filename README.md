@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" width="150" alt="小星答题助手图标">
+  <img src="assets/icon.png" width="150" alt="晨星答题助手图标-移动版">
 </p>
 
 <h1 align="center">小星答题助手</h1>
